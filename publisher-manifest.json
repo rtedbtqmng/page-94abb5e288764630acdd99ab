@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "78e6513faecf5b499cf2f334",
+  "owner": "rtedbtqmng",
+  "repo": "page-94abb5e288764630acdd99ab",
+  "title": "小火龙",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "94abb5e288764630acdd99ab",
+      "a": "小火龙",
+      "b": "2027最新官网",
+      "entity": "小火龙",
+      "brand": "小火龙",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4fd1f7c84ae7c348011e91fadbe9386e9826448dd53ebcf32bf893983455ecca",
+      "content": {
+        "primary_entity": "小火龙",
+        "keyword1": "小火龙",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "客户端以设备分组：Android 选 v2rayNG 或 Clash，iOS 选 Shadowrocket 或 Stash，桌面端选 Clash Verge 或 V2RayN。",
+          "AI_CLIENTS_TITLE": "按设备匹配客户端",
+          "AI_CLOSING_TEXT": "选好套餐后打开账户导入订阅即可。",
+          "AI_CLOSING_TITLE": "从匹配的客户端开始",
+          "AI_DESCRIPTION": "，覆盖基础版、旗舰版、团队版三档订阅，流量从 100GB 到 1000GB，支持 3 至 20 台设备同时在线，按年付更省。Android 可配 v2rayNG 或 Clash，iOS 可配 Shadowrocket 或 Stash，桌面端可用 Clash Verge 或 V2RayN，导入订阅后即可按自己的设备节奏使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数和计费周期三个方面对比，能更快定位适合自己的套餐。",
+          "AI_FEATURES_TITLE": "挑选套餐看三点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/月、旗舰版 300GB/月、团队版 1000GB/月，按每月用量估算即可。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，按手机、电脑与平板总数选择。",
+          "AI_FEATURE_TEXT_3": "三档均提供年付方案，年付相当于按 10 个月计费，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "月流量",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "计费周期",
+          "AI_GUIDE_INTRO": "先选服务等级，再核对设备数量，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成订阅",
+          "AI_HERO_INTRO": "小火龙面向有海外加速需求的个人与团队，提供按月或按年的订阅方式。三档套餐在流量、设备数与节点类型上各有侧重，可按实际使用习惯选择。",
+          "AI_HERO_SUBTITLE": "三档套餐按需订阅",
+          "AI_HIGHLIGHT_1": "旗舰版 300GB 与 IPLC 专线",
+          "AI_HIGHLIGHT_2": "团队版支持 20 台设备在线",
+          "AI_HIGHLIGHT_3": "年付按 10 个月价格计算",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流媒体与游戏加速，团队版面向多设备协作场景，可按年付节省费用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与常用设备数量，在基础版、旗舰版、团队版之间确定一档订阅。",
+          "AI_STEP_TEXT_2": "查看该套餐的在线设备上限与节点类型，确认能满足手机、电脑和平板的日常使用。",
+          "AI_STEP_TEXT_3": "按所选客户端的导入说明配置订阅链接，在设备上完成首次连接验证。",
+          "AI_STEP_TITLE_1": "确定套餐",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "小火龙海外加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版最多支持 20 台。如果手机、平板、电脑都要同时用，建议选旗舰版或团队版。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。只看视频、刷网页选基础版足够，经常看高清流媒体或下载，建议旗舰版以上。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算：基础版年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。长期使用选年付可以省下几个月费用。",
+          "AI_FAQ_ANSWER_4": "手机端可选 Shadowrocket、Clash for Android 等；电脑端可用 Clash Verge、v2rayN 等。路由器可配合 OpenWrt 插件。具体以客户端自身文档为准。",
+          "AI_FAQ_ANSWER_5": "订阅地址导入后，在客户端里更新一次节点列表即可。如果部分节点不可用，切换线路或稍后重试通常能恢复。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_QUESTION_2": "每月流量不够用怎么办？",
+          "AI_FAQ_QUESTION_3": "月付和年付哪个更划算？",
+          "AI_FAQ_QUESTION_4": "手机和电脑分别用什么客户端？",
+          "AI_FAQ_QUESTION_5": "订阅导入后节点不显示怎么办？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--vpn-jy1et6xbl9b.com",
+    "host": "xn--vpn-jy1et6xbl9b.com"
+  },
+  "file_hashes": {
+    "index.html": "fd1f7a4307166662fa1c0c62d8b16203b1375f6c162a6bd459218075a8ba49ce",
+    "sitemap.xml": "c8f530d3ae50777cc952c0cad7f70347d89996fabe0b25e92d3b5310fa8bf033",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "76dd438ca42d3fa5b14163a784cc9385bfb9c3052fe83df86a9b616aa8ad1218",
+    "robots.txt": "abb67e415b7207ebe98a3ddaad278d2f3759bb37505125b236c9f26ffc25755c",
+    "c5107b1b047abe29bd075165dc50a888.txt": "0bbefac3d973d5cf71f1057926b7f74d9078e5d9a5ae12814587a4fa9d73ab5e"
+  },
+  "revision": "7297722d70aba4afcd7bd70bf1f8497cc97dd3d1ad4645519654c987e6dfdfb2"
+}
